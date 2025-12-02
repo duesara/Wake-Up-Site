@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>wkup dc</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- This will point to the CSS file we create next -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="images/zen.png" />
+</head>
+
+<body>
+  <!-- Site header / navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/wakeupnocircle.png" alt="Wake Up DC" />
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="organizers.html" class="nav-link">Organizers</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <!-- Hero / front cover -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow"> Plum Village Tradition • Washington, DC</p>
+          <h1 class="hero-logo">
+            <img src="images/wulogo.png" alt="Wake Up DC" />
+          </h1>
+          <p class="hero-subtitle">
+            A mindfulness community for young people practicing in the spirit
+            of Thich Nhat Hanh and Plum Village. We gather to breathe, sit,
+            walk, and listen deeply together.
+          </p>
+          <div class="hero-actions">
+            <a href="https://discord.gg/zVN9Yg87QB" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              Join Our Discord
+            </a>
+            <a href="about.html" class="btn btn-ghost">
+              Learn About Wake Up DC
+            </a>
+          </div>
+        </div>
+
+        <!-- Visuals Column -->
+        <div class="hero-visuals">
+          <div id="three-container"></div>
+
+          <div class="meditation-card">
+            <h3>Our Practice</h3>
+            <div class="meditation-types">
+              <div class="meditation-type">
+                <strong>Sitting</strong>
+                <p>Guided meditation to settle the mind.</p>
+              </div>
+              <div class="meditation-type">
+                <strong>Walking</strong>
+                <p>Mindful steps to touch the earth.</p>
+              </div>
+              <div class="meditation-type">
+                <strong>Tea</strong>
+                <p>Drinking tea in deep awareness.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- 3D Object Container -->
+    <!-- We place it here or inside hero, depending on desired layout. 
+         Let's put it inside hero via absolute positioning or similar in CSS. 
+         For now, I'll append it to the hero section for better context. -->
+
+    <script type="module" src="js/main.js"></script>
+
+    <!-- Simple secondary section -->
+    <section class="section section-muted">
+      <div class="container section-split">
+        <div>
+          <h2>Practice together, calmly and simply</h2>
+          <p>
+            You do not need to be “good at meditation” or have any
+            background in Buddhism to join us. Wake Up DC is open to
+            anyone who wishes to touch more peace, understanding, and
+            compassion in their life.
+          </p>
+        </div>
+        <div class="bullet-grid">
+          <div class="bullet">
+            <h3>Online gatherings</h3>
+            <p>
+              We meet on Discord for guided sitting, deep relaxation,
+              and sharing from the heart.
+            </p>
+          </div>
+          <div class="bullet">
+            <h3>Local meetups</h3>
+            <p>
+              When possible, we host in-person circles in the DC area
+              for walking meditation and tea.
+            </p>
+          </div>
+          <div class="bullet">
+            <h3>Rooted in Plum Village</h3>
+            <p>
+              Our practices are inspired by Thich Nhat Hanh and the
+              Plum Village monastic community, adapted to our everyday lives.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        © <span id="year"></span> Wake Up DC. This is a community-led group
+        and not an official Plum Village organization.
+      </p>
+      <div class="footer-links">
+        <a href="mailto:wakeupdc@googlegroups.com" class="footer-link">Email</a>
+        <a href="https://discord.gg/YOUR_INVITE_HERE" target="_blank" rel="noopener noreferrer" class="footer-link">
+          Join the Discord
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Automatically set the current year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>

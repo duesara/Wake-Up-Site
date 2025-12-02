@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Events • wkup dc</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="images/zen.png" />
+</head>
+
+<body>
+  <!-- Header / nav -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/wakeupnocircle.png" alt="Wake Up DC" />
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="events.html" class="nav-link active">Events</a>
+        <a href="organizers.html" class="nav-link">Organizers</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- Intro section -->
+    <section class="section">
+      <div class="container">
+        <h1>Upcoming Events</h1>
+        <p class="hero-subtitle">
+          We gather for meditation, dharma sharing, mindful walks,
+          and simple moments of presence together in Washington, DC and online.
+        </p>
+      </div>
+    </section>
+
+    <!-- Calendar section -->
+    <section class="section section-muted">
+      <div class="container">
+        <h2>Community Calendar</h2>
+        <p>
+          This calendar shows upcoming gatherings. Click an event to see the
+          time, date, location, and how to join.
+        </p>
+
+        <!-- Soft, centered calendar shell -->
+        <div class="calendar-shell">
+          <iframe class="calendar-frame" src="https://luma.com/embed/calendar/cal-TgsxLavRdgOVFDP/events?lt=light"
+            width="600" height="400" frameborder="0" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+        </div>
+
+        <div class="info-card">
+          <h3>How to join</h3>
+          <ol>
+            <li>Click on an event in the calendar for details.</li>
+            <li>Check if it is online (Discord) or in-person in DC.</li>
+            <li>For Discord events, join the appropriate voice or text channel.</li>
+          </ol>
+          <a href="https://discord.gg/zVN9Yg87QB" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            Join Discord for Event Updates
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Wake Up DC.</p>
+      <div class="footer-links">
+        <a href="mailto:wakeupdc@googlegroups.com" class="footer-link">Email</a>
+        <a href="https://discord.gg/zVN9Yg87QB" target="_blank" rel="noopener noreferrer" class="footer-link">
+          Discord
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>

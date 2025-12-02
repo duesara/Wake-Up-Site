@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Organizers • wkup dc</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="images/zen.png" />
+</head>
+
+<body>
+  <!-- Header / nav -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/wakeupnocircle.png" alt="Wake Up DC" />
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="organizers.html" class="nav-link active">Organizers</a>
+        <a href="about.html" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- Intro -->
+    <section class="section">
+      <div class="container">
+        <h1>Community Organizers</h1>
+        <p class="hero-subtitle">
+          Wake Up DC is a peer-led space. We are friends on the path, offering
+          our time and energy to hold a simple, gentle container for practice.
+          We are not teachers — just practitioners learning alongside you.
+        </p>
+      </div>
+    </section>
+
+    <!-- Organizers grid -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="team-grid">
+          <!-- Organizer 1 -->
+          <article class="team-card">
+            <div class="avatar-placeholder">
+              <span>AJ</span>
+            </div>
+            <h2 class="team-name">Ara Jabar</h2>
+            <p class="team-role"> Technical Coordinator & Host</p>
+            <p class="team-bio">
+              Ara helps organize gatherings, welcome new friends, and keep the
+              technical aspects of the community running smoothly.
+              Interests: philosophy, music, books, and rock climbing.
+            </p>
+          </article>
+
+          <!-- Organizer 2 -->
+          <article class="team-card">
+            <div class="avatar-placeholder">
+              <span>CH</span>
+            </div>
+            <h2 class="team-name">Christopher</h2>
+            <p class="team-role">Practice Facilitator</p>
+            <p class="team-bio">
+              Christopher offers basic Plum Village–style practices such as mindful
+              breathing, guided meditations, and short readings from Thich Nhat Hanh,
+              always in a gentle and accessible way.
+              Interests: x, y, z.
+            </p>
+          </article>
+
+          <!-- Organizer 3 -->
+          <article class="team-card">
+            <div class="avatar-placeholder">
+              <span>SU</span>
+            </div>
+            <h2 class="team-name">Sunil</h2>
+            <p class="team-role">Practice Facilitator & Host</p>
+            <p class="team-bio">
+              Sunil has many years of practice in the Plum Village tradition
+              and is a dedicated practitioner of mindfulness and meditation.
+              Interests: x, y, z.
+            </p>
+          </article>
+
+          <!-- Organizer 4 (optional placeholder) -->
+          <article class="team-card">
+            <div class="avatar-placeholder">
+              <span>AL</span>
+            </div>
+            <h2 class="team-name">Alyssa</h2>
+            <p class="team-role">Cordinator & Host</p>
+            <p class="team-bio">
+              Alyssa has many years of practice in the Plum Village tradition
+              and is a dedicated practitioner of mindfulness and meditation.
+              Interests: x, y, z.
+            </p>
+          </article>
+        </div>
+
+        <div class="info-card">
+          <h3>Interested in helping hold the space?</h3>
+          <p>
+            If you feel moved to support Wake Up DC — by facilitating,
+            welcoming newcomers, offering help, or simply being a steady
+            presence — please reach out to an organizer in our Discord.
+          </p>
+          <a href="https://discord.gg/zVN9Yg87QB" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
+            Message an Organizer on Discord
+          </a>
+          <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">
+            Or email us at <a href="mailto:wakeupdc@googlegroups.com"
+              style="color: var(--accent);">wakeupdc@googlegroups.com</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Wake Up DC.</p>
+      <div class="footer-links">
+        <a href="mailto:wakeupdc@googlegroups.com" class="footer-link">Email</a>
+        <a href="https://discord.gg/zVN9Yg87QB" target="_blank" rel="noopener noreferrer" class="footer-link">
+          Discord
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
